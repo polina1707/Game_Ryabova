@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Рейтинг</title>
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="rating-header">
+        <button onclick="window.location.href='menu.html'" class="back-btn">
+            Назад в меню
+        </button>
+        <h2>Результаты</h2>
+    </div>
+
+    <h3>Рейтинг игроков</h3>
+    <table id="ratingTable"></table>
+
+    <div class="rating-actions">
+        <button onclick="location.href='index.html'">Новая игра</button>
+        <button id="clearRatingBtn">Очистить рейтинг</button>
+    </div>
+
+</div>
+
+<script src="../js/storage.js"></script>
+<script src="../js/rating.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Меню</title>
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<div class="menu-wrapper">
+
+    <div class="menu-top">
+        <div id="menuPlayer"></div>
+
+        <div class="menu-buttons">
+            <button onclick="location.href='rating.html'">Рейтинг</button>
+            <button onclick="showRules()">Правила</button>
+        </div>
+    </div>
+
+    <div class="levels">
+        <div id="easyCard" class="level-card light">Лёгкие уровни</div>
+        <div id="mediumCard" class="level-card medium">Средние уровни</div>
+        <div id="hardCard" class="level-card dark">Сложные уровни</div>
+    </div>
+    <button id="logoutBtn" class="logout-btn">Выход</button>
+</div>
+<div id="rulesModal" class="modal">
+    <div class="modal-content">
+        <span id="closeModal" class="close">&times;</span>
+        <h2>Правила игры</h2>
+
+        <p><strong>Общая цель:</strong> набрать как можно больше баллов за точность выполнения заданий.</p>
+
+        <hr>
+
+        <p><strong>Лёгкий уровень</strong></p>
+        <ul>
+            <li>Необходимо навести курсор на объект через указанное количество секунд.</li>
+            <li>Максимум за один подуровень — <strong>100 баллов</strong>.</li>
+            <li>За неточность во времени количество баллов снижается.</li>
+        </ul>
+
+        <p><strong>Средний уровень</strong></p>
+        <ul>
+            <li>Необходимо выполнить двойной клик в нужный момент времени.</li>
+            <li>Максимум за один подуровень — <strong>150 баллов</strong>.</li>
+            <li>Чем больше ошибка по времени, тем меньше начисляется баллов.</li>
+        </ul>
+
+        <p><strong>Сложный уровень</strong></p>
+        <ul>
+            <li>Необходимо определить время движения объекта и ввести его вручную.</li>
+            <li>Максимум за один подуровень — <strong>250 баллов</strong>.</li>
+            <li>При неточном ответе баллы уменьшаются в зависимости от ошибки.</li>
+        </ul>
+
+        <hr>
+
+        <p><strong>Важно:</strong></p>
+        <ul>
+            <li>На прохождение каждого уровня даётся <strong>60 секунд</strong>.</li>
+            <li>По истечении времени уровень автоматически считается непройденным.</li>
+            <li>Для полной победы необходимо набрать не менее <strong>1000 баллов</strong>.</li>
+        </ul>
+    </div>
+</div>
+<script src="../js/storage.js"></script>
+<script src="../js/menu.js"></script>
+
+</body>
+</html>

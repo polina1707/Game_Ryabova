@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Игра</title>
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<div class="game-wrapper">
+
+    <div class="top-panel">
+        <div id="playerInfo"></div>
+        <div id="scoreInfo">0</div>
+        <div id="levelInfo">Уровень: 1</div>
+        <div class="timer-bar">
+            <div id="timerFill"></div>
+        </div>
+    </div>
+
+    <div id="gameArea"></div>
+    <button class="finish-btn" onclick="finishLevelEarly()">
+        Завершить уровень
+    </button>
+    <div id="message"></div>
+
+</div>
+
+<script src="../js/storage.js"></script>
+<script src="../js/game.js"></script>
+</body>
+</html>
